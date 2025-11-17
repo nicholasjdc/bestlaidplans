@@ -1,0 +1,156 @@
+
+
+
+
+
+
+Sample Game
+
+Player 1 - Lantern/Hand with Omnisscience Master Plan
+Player 2 - Mono Heart with Domination Master Plan
+
+Start of Game Both select two faction power sources then Players draw 5 bringing their hands to seven. They are
+
+P1 - L(antern) Power, (Han)D Power, Bounty, Glare, Vision Seeker, Power Rationing, Amplify
+
+P2 - 2 H(eart Power), 2 Power Junkie, Growth Tender, Burst, Writhing Fleshtree
+
+Turn 1 
+P1 start
+Plays D Power. Gains 1 Power and a Hand Influence
+Passes
+-
+P2
+Plays H Power
+Expends it to play Power Junkie
+-
+P1 
+Plays Bounty, 
+-
+P2
+Chooses Power Junkie as target for Bounty. 
+Attacks with Power Junkie Dealing 1 to P1’s Master Plan bringing it from 12 to 11 HP
+-
+P1 
+Passes
+-
+P2 passes. 
+
+Turn 2 Both Draw P2 starts
+Draws a second Growth Tender
+Hand is 1 H(eart Power), Power Junkie, 2 Growth Tender, Burst, Writhing Fleshtree
+Plays second H Power
+Taps Power Junkie for Power 
+Plays Growth Tender. Growth Tender is slow, meaning P2 loses the ability to attack. 
+P1 Responds by playing an L power and using Glare on Power Junkie. 
+Resolves
+-
+P1
+Draws for Bounty. Draws Glare, Thought Police, and Amplify
+Hand is Glare, Vision Seeker, Power Rationing, Thought Police, Amplifyx2
+Passes
+-
+P2 
+Passes
+
+Turn 3
+P1 
+Draws scorn
+Hand is Glare, Vision Seeker, Power Rationing, Amplifyx2, Thought Police, Scorn
+Plays an Amplify as a L Power
+Passes waiting for P2 to act. 
+-
+P2 
+Draws Dragon’s Teeth
+Hand is 1 H(eart Power), Power Junkie, Growth Tender, Burst, Writhing Fleshtree,Dragon’s teeth
+Plays Power Junkie as H power
+Taps Growth Tender for Power
+Plays Writhing Fleshtree. 
+-
+P1
+Plays Vision Seeker
+-
+P2
+Passes
+-
+P1 retains the ability to attack as their Asset was medium speed, but since they are out of power they pass as well
+
+Turn 4 both draw
+P2
+Draws Insectile ambusher
+Hand is Growth Tender, Burst, insectile ambusher, dragon’s teeth
+Attacks with Fleshtree
+P1 could theoretically deal enough damage by blocking and burning it, but it’s ability to pump itself makes this inadvisable. It gets through, dealing three and bringing P1 down to 8.
+-
+P1
+Draws Power Siphon
+Hand is Glare, Vision Seeker, Power Rationing, Amplify, Scorn, Thought Police, Power Siphon
+Figures Power rationing is never going to be useful, plays it as power and passes. 
+-
+P2 plays Cadavar harvester, returning his dead power junkie to hand
+-
+P1 
+Passes
+-
+P2
+Plays Burst as Power
+Taps both Growth tender and cadaver harvester to have enough mana to produce a 1/1 for free next turn using his Master Plan
+-
+P1 
+This is what P1 has been waiting for. 
+They declare an attack with vision seeker, targeting the tapped Cadavar Harvester.Then they cast Blitz Speed Power Siphon targeting the Cadavar Harvester who’s Battling Vision Seeker.  Before passing priority they cast a quick Blitz speed Amplify into fast speed Glare, which due to the buff by Amplify is enough to kill the growth Tender. Vision seeker is A Terrifying 6/4 due to all the spellcasting
+P2 This is bad! P1 is about to clear both of my useful creatures without losing their own. 
+P2 responds by casting Burst onto their own Growth Tender, turning it into a 4/4 and ensuring a trade.
+Combat resolves. Growth Tender+Cadavar Harvester die as does Vision Seeker. Power Siphon Heals P1’s Master plan 6, bringing it to 14. 
+-
+P2 Passes banking only 1 mana
+-
+P1 Passes. 
+
+Turn 5 
+P1 draws hubris
+Hand is L Power, Thought Police, Scorn, Hubris
+Plays the L power fetched by amplify
+P1 I’ve cleared the board but I need more firepower than I’ve got right now to clear that stupid tree. Luckily that play last turn gave me enough time to just ignore it in the mean time
+Plays Thought police, which captures power junkie from P2’s hand. 
+-
+P2 
+Draws pit fight, which fortunately wasn’t revealed by thought police or they would have nabbed it. 
+Hand is H Power insectile ambusher, dragon’s teeth
+Plays the H power generated from Burst’s Fetch
+Plays insectile ambusher. Because it has Blitz P2 retains priority. 
+Attacks with both. 
+No blocks bringing P1 MP down to 9
+-
+P1
+Plays Hubris In front of their MP
+-
+P2
+Passes
+-
+Attacks with thought police, which is buffed by hubris into a 3/3 and takes p2 down to 9
+
+Turn 6 
+P2 draws another flesh tree
+Hand is Flesh tree, Dragon’s Teeth
+P2 Great! Another ace! This Hubris is keeping me from attacking as a  squad but once I clear that away P1 won’t have anything that can handle my trees or my Dragon’s Teeth.
+Attacks with tree, threatening to destroy Hubris.
+P1 blocks with though police and uses Fleshtree’s ability to reduce it’s stats 
+(but sacrificing a power to do so). 
+P2 Two can play at that game I buff my tree!
+Resolves, thought police dies. And tree is brought to 4 health.
+-
+Draws Echo of the founder, Hand is Echo and Scorn
+P1 Passes
+-
+P2
+Tree Time!
+Plays the newly liberated power junkie as power
+Then plays a second Fleshtree.
+-
+P1
+
+Plays Scorn! What a Blowout! P1 had only been planning on killing one tree with this spell but they’d certainly take two! P2 had exhausted all his power and couldn’t afford to buff his new tree out of range. 
+-
+P2 looks down and this dragon’s teeth is seeming pretty ineffectual against this hubris. 
+P2 concedes. 

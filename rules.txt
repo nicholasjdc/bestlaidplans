@@ -1,0 +1,866 @@
+Rules
+Win Condition - All your opponents' plans are destroyed. 
+
+Locations on table
+
+Hand - Where you hold cards to play
+
+Deck - From where Cards are drawn
+
+Graveyard - where cards are discarded to
+
+Battlefield - Where cards in play operate
+
+Power and influence - your resources used to play cards
+
+Plan layers - your cards that modify the battlefield and represent your proximity to defeat
+
+Types of Cards
+
+Assets - Your operatives that attack, defend, and otherwise further your goals. Assets have power and durability. When an asset receives damage that reduces it’s health. When it’s health reaches 0 it dies. 
+
+Spells - cards that produce some kind of immediate effect then go to the graveyard. Spells have a Flux level you can amplify and your opponents can damage. The flux level often modifies the power of the spell and the flux being reduced to zero causes them to fade into nothing.
+
+Plans - Card type that produce long term enduring effects on the battlefield that reshape the playspace. Plans are layered on top of one another with the top plan being the one vulnerable to opponents. Plans have a durability, similar to assets. 
+
+Power Sources - cards that can only be used as power. Begin the game with 2 and are produced  by some effects.
+
+Core Concepts 
+
+Power and Influence - Primary non card Resources. Up to one card in your hand may be played as a power power turn. When you play a card as a power you gain one total power and one influence of the type of the card that was played. To play a card, you check to see if you have the requisite influence, then spend the power required to cast it. Power is refreshed every turn and can be sacrificed by certain cards for effects. 
+
+Card Speed - Cards can be Slow, Medium, or Fast speed. This determines when you can play a card. You may play fast cards any time you have priority or the opportunity to respond to another card being played. You may play medium spells any time it is your turn to act. You may only play slow spells when it is your turn to act and after you’ve attacked. If you haven’t attacked, playing a slow cards makes you lose the attack token. 
+
+Priority - Turns are shared. Players alternate taking an action. Taking an action is either playing a card, attacking, or passing. When you play a card without Blitz the opponent has the chance to respond with Fast cards/abilties or pass. If they play a card you have the chance to respond with a Fast card of your own until you both pass. Once both players pass on their turns to take an action the turn ends and all power and attack tokens are lost. Players alternate going first.
+
+The Stack - When players are responding to cards with fast cards, this game uses the principle of the stack, last on first off. The cards that are play most recently resolve first. This does not apply to Blitz cards that Resolve immediately and do not pass priority. Cards on the stack may be target and damaged just like cards on the battlefield. Cards and abilities on the stack are referred to as insubstantia.
+
+Plan Layers - When you play a plan card they go into your plan pile either in Front or in the Back. The Front card in your plan is vulnerable to enemy attacks so it is important to decide carefully which plan you will have exposed. Plans with the Obvious keyword must be deployed in front, although you may then deploy other plans in front of them. Some cards may alter the order of your plans and creatures with hunter may attack plans deeper in the stack.
+
+Attack Token - Every turn each player receives an attack token. This represents that you have not yet attacked. Attacking spends your attack token, although some cards and abilities may restore it. 
+
+Attacking and Blocking - When you have priority you may attack with your assets instead of playing a card or passing. You may attack with any number of untapped assets, which taps them. By default your attacks will target the Front of the opponents Plan Layers but you may also have individual assets attack tapped opposing assets. Hunters may attack untapped assets or Plans that are not in front. Attacking begins the stack, even if you have not played any fast spells. The defending player may have any untapped asset block, preventing an attacker from reaching their target. After the stack resolves assets deal damage to one another. Unblocked assets deal damage to a plan.
+
+Important Keywords
+
+Blitz - resolves immediately. Can be played to immediately attack, or if at fast speed, block.
+
+Hunter - can target untapped creatures and hidden plans during attacks
+
+Amplify - can enhance either your spell’s flux, your asset’s/plan’s durability
+
+Obvious - This plan can only be played on top of your layers
+
+Warded - Your asset or insubstantia has a shield which will negate the first instance of hostile effects.
+
+Quick Strike/Attack - Deal damage before other assets. Quick Attack only works while attacking.
+
+Spillover - excess damage is dealt to targets that the opposing assets are blocking for. Can kill one plan and spill over to the next.
+
+Capture - Certain spells, plans, and assets can imprison an insubstantia, asset, or power. There will be a warden responsible for those captures. That card will be negated until the warden is killed or captured. If a warden itself is captured the new warden will inherit opposing captures and release friendly ones. Released assets and power will return to play in the status they left but untapped. Released spells and abilities will return to hand and be free this turn. There may be different release protocol as specified on card. 
+
+Hidden - Assets and plans can be disguised to trap an opponent. An asset or a plan with hidden may be played disguised/ face down for 2 power. They will both have 2 durability and assets will have two power. While face down they will have an alternative cost to reveal themselves. This counts as playing a card. They reveal themselves at Fast Speed with Blitz but if that causes an ability to activate that will enter the stack. 
+
+Evasive - Can only be blocked by other assets with evasive
+
+Venomous - Any damage dealt to another asset will kill it. 
+
+Channel - Add a temporary power to your pool
+
+Regeneration - heals at the end of the turn. May specify a number healed. Plans have no healing limit. 
+
+Decay - takes damage at the start of the turn. May specify a number of damage. If unspecified it takes its health worth of damage
+
+Fetch - Add a power source of this cards faction to your hand
+
+Predict X - Look at the top X and put any of them into the GY and then put them back in any order.
+
+Tether - some plans in the clock faction modify creatures and are “tethered”. If that creature is removed from play so is the plan
+
+Reveal X - The opponent reveals x unrevealed cards from their hand. Usually this precedes the player choosing a card from it for some purpose (the player may choose unrevealed cards).
+
+
+
+Factions
+Flaying Lantern
+Styles: Powerful spellcasters, generate huge temporary bursts of power. Amplifying spells and interacting with opponents at every stage of the game. 
+Strengths: Versatile interaction, aggressive assets. Amplify mechanic. 
+Weaknesses: Poor blocking. Can burn out of cards and other resources. 
+Card Advantage: Challenging. Some card generation and significant scrying. 
+
+Stone Clock
+Styles: Wearing down opponents. Cards that pare down or ramp up. Tricks in the form of plots. Control over deck and combat phases.
+Strengths: power/mana accumulation. Over rate temporary assets. 
+Weaknesses: Most powerful cards fade away. Creatures above rate but not very versatile
+Card Advantage: look at and conditionally play cards off the top of the library.
+
+Heart of Nectar
+Styles: Sudden bursts of strength and power. Modify power of friends and foes. Creatures produce power. Sacrifice other power sources. Can fight other creatures
+Strengths: the best tricks. Efficient creatures that can ramp you. Best at saving creatures. 
+Weaknesses: limited removal/dependant on creatures. 
+Card Advantage: Graveyard recursion of assets
+
+Handprint on Glass
+Styles: Can restrict, isolate, and imprison opponents. Creatures with powerful effects. 
+Strengths: creatures interact with opponents. Best removal that disregards health. 
+Weaknesses: lacks positive tricks/saves. Removal requires creatures/conditions
+Card Advantage: from putting bounties on opposing creatures.
+
+Bloody Scales
+Styles:  Powerful effects that opponents get a say in. powerful on the stack but questionable off it. 
+Strengths: great card advantage, counterspells, hidden creatures
+Weaknesses: Difficult to guarantee an outcome. Lacks reliable single target removal
+Card Advantage: various methods but challenging to get exactly the card you want. 
+Sample Cards 
+Lantern
+
+Assets
+Name
+Cost
+Pow-
+Inf
+Speed
+Text
+Power
+& Durability
+Shot Caller
+1L
+Medium
+Tap Fast Blitz- Amplify next spell by 1
+1/1
+Vision Seeker
+3L
+medium
+Get +2/+0 when a spell or ability resolves. 
+0/4
+Master Tactician 
+6LL
+Medium
+Warded, Quick attack, Hunter.
+Attack - Channel 3
+3/3
+Echo of the Founder
+5LLL
+Slow
+4L Tap Fast - Discard 2 power. Deal 10 to all assets
+8/4
+Bright Hound
+3L
+Slow
+Quick Attack. Can’t Block. Amplify all your spells by one
+3/3
+
+
+Spells
+Name
+Cost
+Speed
+Text
+Flux
+Glare
+2L
+Fast
+Deal 2 to target creature, insubstantia, or plan (layer)
+2
+Amplify
+1L
+Fast Blitz
+Amplify your next spell by 2
+Fetch
+2
+Soul Fire
+2LL
+Fast
+In combat, your asset deals it’s power to another asset or to an insubstantia
+2
+Swathe
+3L
+fast
+Deal 1 damage to all assets and insubstantia
+1
+Channel the light
+4L
+fast
+Deal x damage to target asset, plan, or Unsubstantia. X is the number of L symbols in the cost of your assets and insubstantia
+X
+Forsee
+1LLL
+medium
+Predict 5
+5
+Repudiate
+4L
+Medium
+Deal 2 to anything. Put a glare in hand
+2
+Path of Battle
+2L
+Fast blitz
+Target asset gets +3+1 and spillover
+3
+Annihilate
+3LL
+Medium
+Deal 6 to an asset. More flux makes me cheaper
+3
+
+
+Plans
+
+Name
+Cost
+Speed
+Text
+Durability
+Surger
+3L
+Medium
+Amplify 1. If this plans health exceeds 10 amplify 2
+5
+Fire Trap
+2L
+1L
+Medium
+Hidden. When this takes damage deal 2 damage to that creature and their plots
+4
+Surge 
+4L
+Medium
+Create a 2/2
+Your creatures have attack - Channel 1
+4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Heart
+Assets
+Name
+Cost
+Pow-
+Inf
+Speed
+Text
+Power
+& Durability
+Power Junkie
+1H
+Medium
+Tap Fast Blitz- Channel 1
+1/1
+Morpher
+2h
+Medium
+Target Creature is 3/3 this turn
+3/1
+Growth Tender
+3HH
+Slow
+Tap Fast Blitz- Channel 1
+When I attack sacrifice a power
+4/4
+Insectile Ambusher
+3H
+0HHH
+Fast Blitz
+As an alternate cost you may sacrifice a power
+2/4
+Cadavar harvester
+3HH
+Slow
+On resolution put the top dead asset into your hand
+Tap Fast Blitz- Channel 1
+2/1
+Writhing Fleshtree
+4HHH
+Slow
+Regeneration
+2 Fast - I get +2/+2 sacrifice a power
+Opponents can
+2 Fast - I get -2/-2 sacrifice a power
+3/7
+Grok the Gluttonous
+5HH
+medium
+EoT the weakest enemy and I strike each other
+4/7
+
+
+Spells
+Name
+Cost
+Speed
+Text
+Flux
+Pit Fight
+2H
+Fast
+Two Assets deal their power to each other
+5
+Burst
+2H
+Fast 
+Blitz
+Target Creature is 4/4 this turn
+Fetch
+4
+Mutate
+3HH
+Medium
+Target creature is 5/5 and silenced permanently
+5
+Share Animus
+2HH
+Fast
+One of your assets captures another and gains its stats
+4
+Resurrect
+1H
+Slow
+Put the top asset from your graveyard into you hand. You may sacrifice up to two power to return one more asset each.
+
+
+
+
+Plans
+
+Name
+Cost
+Speed
+Text
+Durability
+Lure
+2HH
+4HH
+Medium
+Blitz
+Opponent creatures must attack if untapped. They may not give up the attack token if they have untapped creatures. 
+Obvious unless you pay 2 more
+1
+Dragons teeth
+5HH
+Slow
+Blitz
+You may damage me any number of times as I enter. Put that many 3/3s into play. When I leave they do.
+Decay 1
+6
+Conjoined Might
+3HH
+2HH
+Medium 
+Hidden
+Your assets get +1+1
+3
+Sacrificial mass
+4HH
+Slow
+Sacrifice all creatures. Creatures you control get +2+2
+6
+
+
+
+
+
+
+
+
+
+
+
+
+Clock
+Assets
+Name
+Cost
+Pow-
+Inf
+Speed
+Text
+Power
+& Durability
+Ratatoskr
+2C
+Medium
+Evasive. If I damaged an opposing plan you may play a power from the top of your library rather than your hand
+1/1
+Time Beast
+3CC
+Slow
+Warded, Decay 1, Quick Strike
+4/4
+Time Warrior
+5C
+Fast
+Your opponent loses the attack token and you gain it
+5/3
+Entropy Elemental
+6C
+slow
+Spillover. All other assets have decay 2. 
+5/5
+Master Planner
+5CC
+slow
+You may look at and play the top card of your library as long as it is a plot. I get +1+1 for every plot in play and in the GY
+0/0
+
+
+Spells
+Name
+Cost
+Speed
+Text
+Flux
+Summon Futurling
+1C
+
+
+
+
+
+
+Crumble
+2C
+Slow Blitz
+Target Asset gets Decay 1
+Fetch
+1
+Gather Strength
+1C
+Slow Blitz
+Sacrifice an Influence to gain 1 power
+1
+Devastation
+6CCC
+Slow
+All Creatures take 8 Damage
+4
+
+
+
+
+
+
+
+
+
+
+
+
+Plans
+
+Name
+Cost
+Speed
+Text
+Durability
+Body of Stone
+3C
+2C
+Medium
+Hidden
+Target Asset gets +3+3. If I am obvious they don’t untap.
+3
+Cast From Future
+4CC
+Medium
+You may look at and play cards off the top of your library so long as they are spells
+5
+Strike from History
+5C
+Fast
+Obvious 
+Bounce target Asset or Insubstantia. For as long as this Plan is in play cards with that name cannot be played 
+4
+Power Egg
+2C
+Medium
+Decay . When destroyed Gain 1 power and draw 1
+2
+Plight of Ages
+2C
+Fast Blitz
+Target Asset gets -4/-4 and +1/+1 for every durability 
+6
+Endless War
+3CC
+Medium
+Attacking does not cause you to lose the attack token
+3
+
+
+Hand
+Assets
+Name
+Cost
+Pow-
+Inf
+Speed
+Text
+Power
+& Durability
+Schemer
+1D
+Medium
+Fast Blitz tap - heal your front plan 1
+1/1
+Bounty Hunter
+3D
+Slow
+Get a Free “Bounty” Card in your hand.
+Hunter
+2/2
+Negator
+4D
+Fast
+Capture target insubstantia. Take damage equal to its durability or flux
+2/7
+Thought Police
+2DD
+Medium
+Opponent Reveals 3. Capture a card from their hand. Return it when I die.
+2/2
+Curfew Angel
+5DD
+Medium
+Evasive. When I deal damage to an opposing plot, the opponent loses the attack token
+2/5
+Abusive Jailor
+3D
+Slow
+Captured opposing cards decay 1
+3/4
+Kidnapper
+3DD
+medium
+Quick Attack. If I deal damage to an enemy I capture them.
+1/2
+Listening Bug
+3D
+medium
+Reveal 3. Select a card. If that card is used as power, draw. If it is played I get +2/+2 and warded
+2/3
+
+
+Spells
+Name
+Cost
+Speed
+Text
+Flux
+Bounty
+1D
+medium
+Target opponent chooses an asset. If it is killed or captured draw 2
+2
+Protective Custody
+1D
+Fast
+Target ally captures another. The captured ally is healed. 
+Fetch
+4
+Scorn
+4D
+Fast
+Deal 8 Damage to the Creature with the most power
+4
+Punishment
+2D
+Fast
+Deal 4 to an Exhausted Asset
+2
+Soul Pry
+1D
+Fast Blitz
+Target Asset get -4/-0 and when it takes damage your front Plan gains that much health
+4
+
+
+Plans
+
+Name
+Cost
+Speed
+Text
+Durability
+Obliette
+4DD
+slow
+Capture Target Asset. If it has more than 3 power I am Obvious
+3
+Hubris
+2D
+Medium
+Obvious
+Opposing assets must attack alone. Friendly assets get +1+1 if they attack alone
+3
+Infinite Prison
+N/A
+N/A
+Master Plan. If you have 3 cards captured simultaneously put Xenophonia Elemental into hand
+12
+Omnipotence
+N/A
+N/A
+When I reach 20 durability put Avatar into hand
+12
+Battery
+1D
+Medium
+Decay 1. When I decay regenerate that much to the plan in front of me
+6
+Power Rationing
+3DD
+medium
+Regen 2. When this plan’s health reaches 6 capture all power.
+2
+
+
+Scales
+Assets
+Name
+Cost
+Pow-
+Inf
+Speed
+Text
+Power
+& Durability
+Spirit of Tithes
+2S
+slow
+Prevent all damage I take unless opponent pays 2
+2/1
+Novice Spelljacker
+1S
+1S
+Medium
+Hidden. Warded. If Ward is Broken get +2/+2
+1/1
+Hit Man
+3S
+2S
+medium
+Hidden. Venomous
+2/2
+Hunted Warrior
+4S
+4S
+Medium
+Hidden. Warded. When Played or revealed give your opponent 2 3/1s
+5/6
+Hostess
+2SS
+Medium
+Tap Fast Blitz - tap target creature
+1/1
+Spanner in the Works
+1S
+medium
+1 Fast - Sacrifice, counter target insubstantia unless its controller pays 1
+1/1
+Welcome Party
+6SS
+5SS
+Medium
+Hidden. Spillover
+6/6
+
+
+Spells
+Name
+Cost
+Speed
+Text
+Flux
+Running Dummies
+2S
+medium
+Create 2 0/2 decoys with hunter.
+
+
+4
+Swap 
+2S
+Fast Blitz
+Swap two allied positions
+Fetch
+2
+Wetware investment
+2S
+Fast
+Sacrifice an asset. Draw 2
+4
+Truth or Dare
+3s
+Medium
+Look at the top 5 of deck. Separate into two piles. Opponent gives you one
+5
+Daze
+1S
+fast
+Tap target Asset and remove it from combat
+1
+Kill your Darlings
+1SSS
+slow
+Separate all Assets into two piles. Your opponent chooses one. The others all take 8
+4
+Redirect
+2S
+fast
+Change the target of an Insubstantia
+2
+Negate
+2S
+fast
+Deal x to target insubstantia. X is your S influence
+x
+Kick the flux capacitor
+1SS
+Fast
+Deal 1 to an insubstantia, 3 if it is fast
+1
+
+
+Plans
+
+Name
+Cost
+Speed
+Text
+Durability
+Enforced Parity
+4SS
+Slow
+Your Assets have Tap fast Blitz - tap target Asset
+Decay 2
+8
+Doppelgangers 
+5SS
+Medium
+Summon 2 0/2 decoys with hunter. Put a temporary “swap” (without fetch) into your hand now and every turn
+3
+At Any Price
+N/A
+N/A
+TBA
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Master Plans
+
+Name
+Passive, for next turn
+Quest
+Familiar Text
+Stats
+Omnisience
+5
+Reveal  opponents hand. Draw 1
+You have stopped 4 insubstantia from resolving. Receive 3 cost fast Floodlight Basilisk 
+Venomous
+When I attack get a basilisk’s glare
+Glare - 0 cost pick a card in opponents hand. When it is played it becomes a 0/X inert statue as long as the basilisk is still in play. 
+6/4
+Omnipotence
+3
+This plan heals 2
+This Quest has 20 durability. Receive 6 cost Slow Avatar
+Power and durability equal to the Master Plan’s Durability. Share health
+X/X
+Domination
+3
+Create a 1/1
+Play 8 assets.
+Receive 3 cost slow Hive Mind
+Regeneration
+All other assets are 3/3. If I would destroy an asset in combat gain control of it instead.
+6/6
+Unmatched Spellmastery
+4
+Augment 1
+You have played spells of Flux of 20
+Receive 4 cost Medium Spellstorm conduit
+Inert.
+Every two spells you play, draw one.
+0/5
+Bloodsoaked Warlord
+3
+All your Assets heal 2
+Your assets have survived damage 6 times. Receive cost 5 medium Scar Tissue Predator 
+Spillover.
+Whenever one of your assets takes damage give him +2/+0
+3/5
+Eternity
+4
+Gain 1 power
+Survive 8 turns.
+Receive 8 cost slow Harbinger of the Last Age
+Spillover
+Opponent puts every card in their deck into the graveyard except the last 3
+8/8
+Infinite Prison
+2
+Wardens get +1/+1
+Capture 3 cards simultaneously. Receive 5 cost slow Xenophobia Elemental 
+Capture all opposing assets. At the start of turn, sacrifice one of your own assets or sacrifice me.
+5/5
+Unmayched Creativity
+2
+Gain 1 of every influence
+Play 15 cards with different names 
+Receive 2 cost medium Lovely Chaos
+At the beginning of your turn add a random card to your hand. 
+5/5
+
+
+Power Sources
+
+Rainbow Source
+Does not give power the turn played
+1 Power Every faction. 
+Versatile source
+Select a faction influence as you play this as a source
+2 faction source
+Every 2 faction combo has a source that can be played for 1 power and both influences

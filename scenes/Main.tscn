@@ -1,0 +1,70 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdiddi3bsniqk"]
+
+[ext_resource type="Script" uid="uid://w8wtpfh24vir" path="res://scripts/Main.gd" id="1_elqb8"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_elqb8")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Player1" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="HandContainer" type="HBoxContainer" parent="UI/Player1"]
+layout_mode = 0
+offset_top = 90.0
+offset_bottom = 90.0
+
+[node name="Battlefield" type="HBoxContainer" parent="UI/Player1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PlanLayers" type="HBoxContainer" parent="UI/Player1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Player2" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HandContainer" type="HBoxContainer" parent="UI/Player2"]
+layout_mode = 0
+offset_top = -90.0
+offset_right = 40.0
+offset_bottom = -50.0
+
+[node name="Battlefield" type="HBoxContainer" parent="UI/Player2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PlanLayers" type="HBoxContainer" parent="UI/Player2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Stack" type="VBoxContainer" parent="UI"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TurnInfo" type="Label" parent="UI"]
+offset_right = 40.0
+offset_bottom = 23.0

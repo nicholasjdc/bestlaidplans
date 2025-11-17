@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dfc4hfj3p8q4r"]
+
+[ext_resource type="Script" uid="uid://5e0qu0sbd8fe" path="res://scripts/ConsolePlaytest.gd" id="1_ehtlq"]
+
+[node name="ConsolePlaytest" type="Node2D"]
+script = ExtResource("1_ehtlq")

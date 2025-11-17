@@ -1,0 +1,106 @@
+GdUnit Test Client connected with id: -9223361265294787546
+Run Test Suite: res://test/test_edge_cases.gd
+test_edge_cases > test_assets_untap_at_turn_start                                   WARNING 27ms
+Report:
+line 29: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_player_draws_at_turn_start                                   WARNING 42ms
+Report:
+line 62: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_both_players_passing_ends_turn                               WARNING 34ms
+Report:
+line 82: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_stack_resolves_lifo                                          WARNING 35ms
+Report:
+line 100: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_spillover_damage_continues_to_next_plan                      FAILED 35ms
+Report:
+line 141: WARNING:
+ Detected <4> orphan nodes during test execution!
+Report:
+line <n/a>: Expecting:
+ '3'
+ but was
+ '5'
+
+test_edge_cases > test_hunter_can_attack_untapped_assets                            WARNING 27ms
+Report:
+line 196: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_hunter_can_attack_non_front_plan                             WARNING 35ms
+Report:
+line 230: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_evasive_can_only_be_blocked_by_evasive                       WARNING 34ms
+Report:
+line 269: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_venomous_any_damage_kills                                    WARNING 35ms
+Report:
+line 327: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_cant_play_medium_on_opponent_turn                            WARNING 35ms
+Report:
+line 365: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_cant_play_slow_on_opponent_turn                              WARNING 27ms
+Report:
+line 391: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_cant_play_slow_after_attacking                               WARNING 35ms
+Report:
+line 414: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_can_play_fast_on_opponent_turn                               WARNING 34ms
+Report:
+line 456: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_capture_inheritance_when_warden_captured                     PASSED 34ms
+test_edge_cases > test_game_starts_with_power_sources_and_draw                      WARNING 35ms
+Report:
+line 538: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_quick_attack_only_works_while_attacking                      WARNING 27ms
+Report:
+line 568: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_blitz_can_attack_immediately                                 WARNING 35ms
+Report:
+line 616: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_unused_power_lost_at_turn_end                                WARNING 34ms
+Report:
+line 657: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+test_edge_cases > test_attack_token_lost_at_turn_end                                WARNING 21ms
+Report:
+line 673: WARNING:
+ Detected <4> orphan nodes during test execution!
+
+Statistics: 19 tests cases | 0 errors | 1 failures | 0 flaky | 0 skipped | 72 orphans | FAILED 932ms
+
+GdUnit Test Client disconnected with id: -9223361265294787546
+Overall Summary: 19 tests cases | 0 errors | 1 failures | 0 flaky | 0 skipped | 72 orphans |
+Executed test suites: (1/1)
+Executed test cases : (19/19)
+Total execution time: 932ms
+ 
